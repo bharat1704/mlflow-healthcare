@@ -4,11 +4,9 @@ import mlflow.sklearn
 from model_loader import load_model
 
 # Set run ID here after training
-RUN_ID = "81f91a978bf34c8a9db10c3cdad9f0e3"
+RUN_ID = "2610642f49fd4e32835e434b4c9d4615"
 MODEL_URI = f"runs:/{RUN_ID}/model"
-
 model = load_model(MODEL_URI)
-
 app = FastAPI(title="Healthcare Readmission Predictor")
 
 

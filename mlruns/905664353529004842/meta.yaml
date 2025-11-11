@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/905664353529004842
+creation_time: 1762714153359
+experiment_id: '905664353529004842'
+last_update_time: 1762714153359
+lifecycle_stage: active
+name: patient-readmission

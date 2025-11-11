@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/905664353529004842/81f91a978bf34c8a9db10c3cdad9f0e3/artifacts
+end_time: 1762714160449
+entry_point_name: ''
+experiment_id: '905664353529004842'
+lifecycle_stage: active
+run_id: 81f91a978bf34c8a9db10c3cdad9f0e3
+run_name: nebulous-cub-474
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762714153783
+status: 3
+tags: []
+user_id: LENOVO
